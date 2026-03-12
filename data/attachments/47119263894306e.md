@@ -1,0 +1,49 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - main [ref=e3]:
+    - heading "Continue Later Form 2" [level=1] [ref=e6]
+    - generic [ref=e7]: Name
+    - textbox "Name" [ref=e9]
+    - generic [ref=e10]: Type a question
+    - combobox "Type a question" [ref=e12]:
+      - option "Please Select" [selected]
+      - option "1"
+      - option "2"
+      - option "3"
+      - option "4"
+    - generic [ref=e13]: Type a question
+    - textbox "Type a question" [ref=e15]
+    - generic [ref=e16]: Type a question
+    - radiogroup "Type a question" [ref=e18]:
+      - generic [ref=e19]:
+        - radio "a" [ref=e20]
+        - generic [ref=e21] [cursor=pointer]: a
+      - generic [ref=e22]:
+        - radio "b" [ref=e23]
+        - generic [ref=e24] [cursor=pointer]: b
+      - generic [ref=e25]:
+        - radio "c" [ref=e26]
+        - generic [ref=e27] [cursor=pointer]: c
+    - generic [ref=e28]: Type a question
+    - radiogroup "Type a question" [ref=e30]:
+      - generic [ref=e31]:
+        - radio "a" [ref=e32]
+        - generic [ref=e33] [cursor=pointer]: a
+      - generic [ref=e34]:
+        - radio "b" [ref=e35]
+        - generic [ref=e36] [cursor=pointer]: b
+      - generic [ref=e37]:
+        - radio "c" [ref=e38]
+        - generic [ref=e39] [cursor=pointer]: c
+    - button "Submit" [ref=e42] [cursor=pointer]
+  - generic [ref=e45]:
+    - link "Jotform Logo" [ref=e47] [cursor=pointer]:
+      - /url: https://www.jotform.com/products/form-builder/?utm_source=formfooter&utm_medium=banner&utm_term=260701306766455&utm_content=jotform_logo&utm_campaign=powered_by_jotform_le
+      - img "Jotform Logo" [ref=e48]
+    - generic [ref=e49]:
+      - generic [ref=e50]: Now create your own Jotform - It’s free!
+      - link "Create your own Jotform" [ref=e51] [cursor=pointer]:
+        - /url: https://www.jotform.com/products/form-builder/?utm_source=formfooter&utm_medium=banner&utm_term=260701306766455&utm_content=jotform_button&utm_campaign=powered_by_jotform_le
+```
